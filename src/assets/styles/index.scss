@@ -1,0 +1,76 @@
+@import './variables/index.scss';
+@import './fonts/index.scss';
+@import './mixins/index.scss';
+@import './modifiers/index.scss';
+@import './functions/index.scss';
+
+:root {
+    --main-bg-color: #{$main-bg-color};
+    --second-bg-color: #{$second-bg-color};
+
+    --main-border: #{$main-border};
+    --main-border-color: #{$main-border-color};
+
+    --main-button-color: #{$main-button-color};
+
+    --main-button-bg-primary: #{$main-button-bg-primary};
+    --hover-button-bg-primary: #{$hover-button-bg-primary};
+    --disable-button-color-primary: #{$disable-button-color-primary};
+
+    --main-button-bg-secondary: #{$main-button-bg-secondary};
+    --hover-button-bg-secondary: #{$hover-button-bg-secondary};
+    --hover-button-color-secondary: #{$hover-button-color-secondary};
+    --click-button-color-secondary: #{$click-button-color-secondary};
+    --active-button-bg-secondary: #{$active-button-bg-secondary};
+    --disable-button-bg-secondary: #{$disable-button-bg-secondary};
+    --disable-button-color-secondary: #{$disable-button-color-secondary};
+
+    --brackets-color: #{$brackets-color};
+
+    --h1-color: #{$h1-color};
+    --h4-color: #{$h4-color};
+
+    --main-text-color: #{$main-text-color};
+
+    --link-text-color: #{$link-text-color};
+
+    --input-placeholder-color: #{$input-placeholder-color};
+    --input-bg-color: #{$input-bg-color};
+    --input-color: #{$input-color};
+
+    --open-modal-button-bg: #{$open-modal-button-bg};
+    --open-modal-button-color: #{$open-modal-button-color};
+
+    --close-modal-button-bg: #{$close-modal-button-bg};
+
+    --contact-modal-bg: #{$contact-modal-bg};
+
+    --error-color: #{$error-color};
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    input, textarea, button {
+        font-family: 'Manrope', sans-serif;
+    }
+}
+
+h1,
+h2 {
+    margin: 0;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}

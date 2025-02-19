@@ -1,0 +1,49 @@
+@import '../functions/index.scss';
+
+$horizontal-padding: 5vw;
+$horizontal-padding-mobile: rem(16px);
+
+$main-font-family: 'Manrope', sans-serif;
+
+$main-bg-color: #f7fdff;
+$second-bg-color: #f9bd24;
+
+$main-border: 2px solid #1b1b1b;
+$main-border-color: #1b1b1b;
+
+$main-button-color: #1b1b1b;
+
+$main-button-bg-primary: #f7fdff;
+$hover-button-bg-primary: #b9e1f5;
+$disable-button-color-primary: #9a9a9a;
+
+$main-button-bg-secondary: #f9bd24;
+$hover-button-bg-secondary: #194064;
+$hover-button-color-secondary: #f7fdff;
+$click-button-color-secondary: #f9bd24;
+$active-button-bg-secondary: #194064;
+$disable-button-bg-secondary: #9a9a9a;
+$disable-button-color-secondary: #1b1b1b;
+
+$brackets-color: #f9bd24;
+
+$h1-color: #1b1b1b;
+$h4-color: #194064;
+
+$main-text-color: #000;
+$second-text-color: #1b1b1b;
+
+$link-text-color: #194064;
+
+$input-placeholder-color: #9a9a9a;
+$input-bg-color: #f7fdff;
+$input-color: #000;
+
+$open-modal-button-bg: #194064;
+$open-modal-button-color: #f7fdff;
+
+$close-modal-button-bg: #f7fdff;
+
+$contact-modal-bg: #f9bd24;
+
+$error-color: #f9bd24;
